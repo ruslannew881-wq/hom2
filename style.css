@@ -1,0 +1,33 @@
+h1{
+    background-color: #313131;
+text-align: center;
+color: white;
+margin-top: 50px;
+width: 400px;
+height: 50px;
+}
+.div{
+    width: 1000px;
+    height: 638px;
+    border: 5px solid red;
+    margin: auto;
+    background-color: black;
+}
+.div2{
+    padding: 30px;
+}
+.div3{
+    width: 896px;
+    height: 259px;
+    background-color: aqua;
+    margin: auto;
+
+
+}
+.p{
+    padding: 20px;
+}
+.divboos{
+    background-color: rgb(71, 211, 71);
+    padding: 30px;
+}
